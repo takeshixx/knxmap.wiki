@@ -1,0 +1,8 @@
+* [Home](https://github.com/ernw/knxmap/wiki)
+* [Getting Started](https://github.com/ernw/knxmap/wiki/Getting-Started)
+* [How To Use](https://github.com/ernw/knxmap/wiki/How-To-Use)
+ * [Scanning Modes](https://github.com/ernw/knxmap/wiki/Scanning-Modes)
+ * [Bus Monitoring](https://github.com/ernw/knxmap/wiki/Bus-Monitoring)
+ * [Key Bruteforcing](https://github.com/ernw/knxmap/wiki/Key-Bruteforcing)
+ * [Group Messaging](https://github.com/ernw/knxmap/wiki/Group-Messages)
+ * [APCI Functions](https://github.com/ernw/knxmap/wiki/APCI-Functions)
