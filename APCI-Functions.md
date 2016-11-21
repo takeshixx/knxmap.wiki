@@ -7,7 +7,7 @@ KNX provides a range of application layer functions to interact with bus devices
 Send an authorization check to a bus devices. The return value is the access level for the given key. It ranges from 0 (highest level) to 15 (lowest level/authorization failed).
 
 ```
-knxmap.py apci 192.168.0.10 1.1.1 Authorize --key 123
+knxmap apci 192.168.0.10 1.1.1 Authorize --key 123
 ```
 
 ## A_Key_Write
@@ -21,7 +21,7 @@ Change the authorization key for a bus device. This function supports three opti
 This function allows to set different access key for different access levels (from 0 to 15).
 
 ```
-knxmap.py apci 192.168.0.10 1.1.3 Key_Write --key 0xffffffff --new-key 0x11111111
+knxmap apci 192.168.0.10 1.1.3 Key_Write --key 0xffffffff --new-key 0x11111111
 ```
 
 ## A_DeviceDescriptor_Read
@@ -35,7 +35,7 @@ Read the device descriptor of a bus device. The device descriptor is a two byte 
 This value can be parsed by `KnxMessage.parse_device_descriptor()`.
 
 ```
-knxmap.py apci 192.168.0.10 1.1.1 DeviceDescriptor_Read
+knxmap apci 192.168.0.10 1.1.1 DeviceDescriptor_Read
 ```
 
 ## A_PropertyValue_Read
@@ -48,7 +48,7 @@ Read a property from a object of a bus device. Supported options:
 * `--start-index`: The start index for multi byte properties
 
 ```
-knxmap.py apci 192.168.0.10 1.1.1 PropertyValue_Read --property-id 0xb
+knxmap apci 192.168.0.10 1.1.1 PropertyValue_Read --property-id 0xb
 ```
 
 ## A_Memory_Read
@@ -60,7 +60,7 @@ Read memory from a bus device. Supported options:
 * `--key`: Authorization key
 
 ```
-knxmap.py apci 192.168.0.10 1.1.1 Memory_Read --memory-address 0x0060
+knxmap apci 192.168.0.10 1.1.1 Memory_Read --memory-address 0x0060
 ```
 
 ## A_Memory_Write
@@ -73,7 +73,7 @@ Write data to a memory address of a bus device. Supported options:
 * `--key`: Authorization key
 
 ```
-knxmap.py apci 192.168.0.10 1.1.1 Memory_Write --memory-address 0x0060 --memory-data af
+knxmap apci 192.168.0.10 1.1.1 Memory_Write --memory-address 0x0060 --memory-data af
 ```
 
 ## A_Restart
@@ -81,7 +81,7 @@ knxmap.py apci 192.168.0.10 1.1.1 Memory_Write --memory-address 0x0060 --memory-
 Restart a bus device.
 
 ```
-knxmap.py apci 192.168.0.10 1.1.3 Restart
+knxmap apci 192.168.0.10 1.1.3 Restart
 ```
 
 ## Progmode
@@ -89,11 +89,11 @@ knxmap.py apci 192.168.0.10 1.1.3 Restart
 Enable or disable programming mode of bus device. Read the current programming mode status:
 
 ```
-knxmap.py apci 192.168.0.10 1.1.3 Progmode
+knxmap apci 192.168.0.10 1.1.3 Progmode
 ```
 
 Toggle the programming mode on/off:
 
 ```
-knxmap.py apci 192.168.0.10 1.1.3 Progmode --toggle
+knxmap apci 192.168.0.10 1.1.3 Progmode --toggle
 ```
